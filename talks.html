@@ -1,0 +1,18 @@
+---
+title: Talks
+---
+<h1>Talks</h1>
+<ul>
+  {% assign sorted_talks = site.talks | sort: "date" %}
+  {% for talk in sorted_talks reversed %}
+    <li class="talk_list_elem">
+      <!-- If url is specified, make the title contain a link-->
+      {% if talk.link %}
+        <span class="talk_title"><a href="{{ talk.link }}">{{ talk.title }}.</a></span>
+      {% else %}
+        <span class="talk_title">{{ talk.title }}.</span>
+      {% endif %}
+      <span class="venue_details">{{ talk.venue }}, {{ talk.date | date: "%-d %B %Y" }}</span>
+    </li>
+  {% endfor %}
+</ul>

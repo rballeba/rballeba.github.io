@@ -1,0 +1,42 @@
+---
+title: Articles
+---
+<h1>Articles</h1>
+<h2>Preprints</h2>
+<ul>
+  {% assign sorted_preprints = site.articles | where: "type", "preprint" | sort: "date" %}
+  {% for article in sorted_preprints reversed %}
+  <li class="article_list">
+    <div class="article_title_and_authors">
+      <a class="article_title" href="{{ article.url }}">{{ article.title }}</a>, 
+      <span class="article_authors">{{ article.authors }}.</span></div>
+    <div class="links_articles">
+      {% if article.link != null %}
+        <span class="full_site_articles"><a target="_blank" href="{{ article.link }}">Paper</a></span>
+      {% endif %}
+      {% if article.code != null %}
+      <span class="code_articles"><a target="_blank" href="{{ article.code }}">Code</a></span>
+      {% endif %}
+  </div>
+  </li>
+  {% endfor %}
+</ul>
+<h2>Published</h2>
+<ul>
+  {% assign sorted_articles = site.articles | where_exp: "article", "article.type != 'preprint'" | sort: "date" %}
+  {% for article in sorted_articles reversed %}
+    <li class="article_list">
+      <div class="article_title_and_authors">
+        <a class="article_title" href="{{ article.url }}">{{ article.title }}</a>, 
+        <span class="article_authors">{{ article.authors }}.</span></div>
+      <div class="links_articles">
+        {% if article.link != null %}
+          <span class="full_site_articles"><a target="_blank" href="{{ article.link }}">Paper</a></span>
+        {% endif %}
+        {% if article.code != null %}
+        <span class="code_articles"><a target="_blank" href="{{ article.code }}">Code</a></span>
+        {% endif %}
+    </div>
+    </li>
+  {% endfor %}
+</ul>

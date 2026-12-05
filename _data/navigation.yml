@@ -1,0 +1,8 @@
+- name: About
+  link: /
+- name: Articles
+  link: /articles.html
+- name: Talks
+  link: /talks.html
+- name: Others
+  link: others.html

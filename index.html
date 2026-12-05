@@ -1,0 +1,14 @@
+---
+title: Rubén Ballester | About
+---
+<h1>Rubén Ballester</h1>
+<h2>About me</h2>
+<div class="about_block">
+    <div class = "profile_and_social">
+        <img src="{{ site.baseurl }}/assets/images/profile.png" alt="Profile picture">
+    </div>
+    <div class="bio">
+        {% capture markdown_content %}{% include bio.md %}{% endcapture %}
+        {{ markdown_content | markdownify }}
+    </div>
+</div>

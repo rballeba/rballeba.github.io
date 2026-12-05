@@ -1,0 +1,85 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+    line-height: 1.5;
+    background-color: #fbfbfb;
+    font-size: 20px;
+}
+
+body a {
+    color: #0f4d5d;
+
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+// Topbar
+
+.topbar {
+    border-bottom: 1px solid #ccc;
+    padding: 10px 20px;
+}
+
+.topbar a {
+    color: #333;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+
+.topbar a:hover {
+    color: #000;
+}
+.nav_current {
+    color: #0f4d5d !important;
+}
+
+// Index
+.about_block {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.profile_and_social {
+    width: auto;
+    margin-right: 20px;
+    text-align: center; /* Center the image */
+}
+
+.profile_and_social img {
+    width: 250px;
+}
+
+.bio {
+    flex: 1; /* Take the remaining width */
+}
+.bio p {
+    margin-top: 0;
+}
+// Articles
+.article_title {
+    font-style: italic;
+    color: #0f4d5d;
+}
+.article_list {
+    padding: 10px 0px;
+}
+.links_articles a {
+    color:#000;
+    padding-right: 10px;
+    font-size: 18px;
+}
+
+// Talk list
+
+.talk_list_elem {
+    padding: 10px 0px;
+}
+.talk_title {
+    font-style: italic;
+    color: #0f4d5d;
+}

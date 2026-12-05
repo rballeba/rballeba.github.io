@@ -1,0 +1,23 @@
+markdown: kramdown
+
+collections:
+  articles:
+    output: true
+  talks:
+    output: false
+  
+defaults:
+- scope:
+    path: ""
+    type: "articles"
+  values:
+    layout: "article"
+- scope:
+    path: ""
+    type: "posts"
+  values:
+    layout: "post"
+- scope:
+    path: ""
+  values:
+    layout: "default"
